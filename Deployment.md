@@ -15,16 +15,6 @@ Start by checking out the [A2 delpoyment guide](https://github.com/e-ucm/a2/wiki
 
 You might also want to check out the [A2 contributing guide](https://github.com/e-ucm/a2/wiki/Contributing) if you're going to change the source code.
 
-#### A2 module ####
-
-Why do you need [A2](https://github.com/e-ucm/a2) module?
-
-Because it serves as a controlling point for the authentication and authorization between this module (rage-analytics-frontend) and the rage-analytics-backend module.
-
-Start by checking out the [A2 delpoyment guide](https://github.com/e-ucm/a2/wiki/Deployment) and follow the instructions described there.
-
-You might also want to check out the [A2 contributing guide](https://github.com/e-ucm/a2/wiki/Contributing) if you're going to change the source code.
-
 #### Analytics Backend Module ####
 
 [rage-analytics-backend](https://github.com/e-ucm/rage-analytics-backend) is the backend for this module. Provides the main functionality required by this module (rage-analytics-frontend), but it needs to be connected with the [A2](https://github.com/e-ucm/a2) module as a registered application. Go to its [deployment guide](https://github.com/e-ucm/rage-analytics-backend/wiki/Deployment) page and follow the steps described there to start up the service. 
@@ -59,7 +49,7 @@ If you are interested in a more advanced configuration process, you can manually
 
 It's a good practice to run this command before deploying the service. If every test has passed successfully you can follow with the next step (registering the application).
 
-If you want to [contribute](https://github.com/e-ucm/rage-analytics-backend/wiki/Contributing) with pull requests you should always run this command prior to creating the pull request to assure that your changes haven't broken any tests. [Travis CI](https://travis-ci.org/e-ucm/rage-analytics-frontend) will automatically do this for you when the pull request is created. If the tests aren't passed successfully the pull request will not be considered ready and won't be accepted.
+If you want to [contribute](https://github.com/e-ucm/rage-analytics-frontend/wiki/Contributing) with pull requests you should always run this command prior to creating the pull request to assure that your changes haven't broken any tests. [Travis CI](https://travis-ci.org/e-ucm/rage-analytics-frontend) will automatically do this for you when the pull request is created. If the tests aren't passed successfully the pull request will not be considered ready and won't be accepted.
 
 #### Start ####
 
