@@ -9,7 +9,7 @@ After forking the repository you must execute the following command:
     `npm install && npm run fast-setup`.
 
 This will generate the necessary configuration files for running and testing the module.
-In order to check if everything works properly you must have [A2](https://github.com/e-ucm/a2) and [Analytics Backend](https://github.com/e-ucm/rage-analytics-backend) modules up and running. Afterwards, you can launch the service with `npm start` and check out `http://localhost:3350`. 
+In order to check if everything works properly you must have [A2](https://github.com/e-ucm/a2) and [Analytics Backend](https://github.com/e-ucm/rage-analytics-backend) modules up and running. Afterwards, you can launch the service with `npm start` and check out `http://localhost:3350` (`3350` is the default port and it can be changed in the fast-setup). 
 
 You should take a look at a more detailed [deployment guide](https://github.com/e-ucm/rage-analytics-frontend/wiki/Deployment).
 
