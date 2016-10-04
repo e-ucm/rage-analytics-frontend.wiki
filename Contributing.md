@@ -1,6 +1,6 @@
 Contributing to rage-analytics-frontend is easy:
 
-* Fork rage-analytics-backend on http://github.com/e-ucm/rage-analytics-frontend
+* Fork rage-analytics-frontend on http://github.com/e-ucm/rage-analytics-frontend
 * Hack away and send a pull request on Github!
 
 ### Running & Testing ###
@@ -19,7 +19,7 @@ If you modify an existing feature or add a new one, make sure to correctly docum
 
 Don't forget to add the proper tests to the recent changes and additions. Our tests are located in [/tests](https://github.com/e-ucm/rage-analytics-frontend/tree/master/test) folder and are executed using [mocha](https://mochajs.org/) and [shouldjs](http://shouldjs.github.io/).
 
-Keep in mind that rage-analytics-frontend is lincesed under the [Apache 2.0 license](http://en.wikipedia.org/wiki/Apache_License) before you decide to do code contributions.
+Keep in mind that rage-analytics-frontend is licensed under the [Apache 2.0 license](http://en.wikipedia.org/wiki/Apache_License) before you decide to do code contributions.
 
 ### JSHint ###
 
@@ -44,6 +44,6 @@ If you create a new JavaScript file, please add at least some documentation that
 
 Pull requests for the master repository will be checked by at least one core contributor before inclusion. We may reject your pull requests to master if we do not deem them to be ready or fitting. Please don't take offense in that case. We need to make sure things stay somewhat sane and stable.
 
-rage-analytics-frontend uses a forked public project methodology. [Here is a concise tutorial](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Forked-Public-Project) to help you get aquainted with the relevant Git commands for this project type. 
+rage-analytics-frontend uses a forked public project methodology. [Here is a concise tutorial](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Forked-Public-Project) to help you get acquainted with the relevant Git commands for this project type. 
 
 Before you leave check out this [Programming Best Practices Quotes](https://github.com/thomasdavis/best-practices) for developers from around the web.
