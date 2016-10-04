@@ -11,7 +11,7 @@ Why do you need [A2](https://github.com/e-ucm/a2) module?
 
 Because it serves as a controlling point for the authentication and authorization between this module (rage-analytics-frontend) and the rage-analytics-backend module.
 
-Start by checking out the [A2 delpoyment guide](https://github.com/e-ucm/a2/wiki/Deployment) and follow the instructions described there.
+Start by checking out the [A2 deployment guide](https://github.com/e-ucm/a2/wiki/Deployment) and follow the instructions described there.
 
 You might also want to check out the [A2 contributing guide](https://github.com/e-ucm/a2/wiki/Contributing) if you're going to change the source code.
 
@@ -55,6 +55,6 @@ If you want to [contribute](https://github.com/e-ucm/rage-analytics-frontend/wik
 
 `npm start`
 
-Starts the service, check it out at http://localhost:3350/ (default running port). You can start using user interface to sign up with one of the different roles (student, teacher or developer) and start managing games and clases to generate some analytics dashboards (XXX needs its own wiki page).
+Starts the service, check it out at http://localhost:3350/ (default running port). You can start using user interface to sign up with one of the different roles (student, teacher or developer) and start managing games and classes to generate some analytics dashboards.
 
 Congratulations, you've finished deploying rage-analytics-frontend module!
