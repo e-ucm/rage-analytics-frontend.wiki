@@ -33,9 +33,18 @@ Take a look at the [available scripts](https://github.com/e-ucm/rage-analytics-f
 
 Will automatically download and install all the aditional [dependencies](https://github.com/e-ucm/rage-analytics-frontend/blob/master/package.json#L15) required by this module so that we can run it correctly.
 
+Bower is also required. To install:
+
+`npm install -g bower`
+
+`bower install`
+
 #### Setup ####
 
+- Linux
 `npm run fast-setup`
+- Windows
+`npm run fast-setup-win`
 
 `fast-setup` will create the `config.js` and `config-test.js` files with this [default values](https://github.com/e-ucm/rage-analytics-frontend/blob/master/app/config-values.js). These files are required for launching and running tests, more info. can be found [here](https://github.com/e-ucm/rage-analytics-frontend/blob/master/app/config-values.js#L3).
 
@@ -43,9 +52,17 @@ You may also be interested into `npm run setup` for a CLI interactive step by st
 
 If you are interested in a more advanced configuration process, you can manually create two files (`config.js` and `config-test.js`) with the following [content](https://github.com/e-ucm/rage-analytics-frontend/blob/master/app/config-example.js). Do this only if you know what you are configuring since this can create conflicts between the values of the two files, which will result into strange behaviors when launching the application or running the tests.
 
+#### Routes ####
+
+To automatically register the frontend module behind the A2 module run: `npm run routes-signup`
+(Please notice that [A2](https://github.com/e-ucm/a2) must be up and running for this to work)
+
 #### Test ####
 
+- Linux
 `npm test`
+- Windows
+`npm run test-win`
 
 It's a good practice to run this command before deploying the service. If every test has passed successfully you can follow with the next step (registering the application).
 
